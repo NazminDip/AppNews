@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#E8EDF2"
+        android:pathData="M0,0H100V100H0Z"/>
+
+    <!-- Image icon frame -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M30,30 H70 A4,4 0,0 1,74 34
+                          V66 A4,4 0,0 1,70 70
+                          H30 A4,4 0,0 1,26 66
+                          V34 A4,4 0,0 1,30 30 Z"/>
+
+    <!-- Sun circle -->
+    <path
+        android:fillColor="#E8EDF2"
+        android:pathData="M42,44 A6,6 0,1 1,42 43.99 Z"/>
+
+    <!-- Mountain shape -->
+    <path
+        android:fillColor="#E8EDF2"
+        android:pathData="M26,66 L42,50 L52,60 L60,52 L74,66 Z"/>
+
+</vector>
